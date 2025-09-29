@@ -17,7 +17,7 @@
  ## Installation  
  1. Clone the repository:  
  ```bash  
- git clone <your-repo-url>  
+ git clone https://github.com/amraoui-mo7amed/wazzuf-scraper
  cd wazzuf-scraper  
  ```  
  2. Create a virtual environment and activate it:  
